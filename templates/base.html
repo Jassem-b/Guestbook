@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Guestbook</title>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('home') }}">Home</a> |
+        <a href="{{ url_for('sign') }}">Sign Guestbook</a> |
+        <a href="{{ url_for('guestbook') }}">View Entries</a> |
+        <a href="{{ url_for('clear') }}">Clear Entries</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>
